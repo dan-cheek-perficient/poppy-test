@@ -1,0 +1,9 @@
+{
+  "client_id": "https://dan-cheek-perficient.github.io/poppy-test/agent.json",
+  "client_name": "Poppy validator (test)",
+  "jwks_uri": "https://dan-cheek-perficient.github.io/poppy-test/jwks.json",
+  "redirect_uris": [
+    "https://dan-cheek-perficient.github.io/poppy-test/callback"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt"
+}

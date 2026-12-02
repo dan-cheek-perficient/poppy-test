@@ -1,0 +1,21 @@
+{
+  "keys": [
+    {
+      "kty": "EC",
+      "crv": "P-256",
+      "x": "4vKS552KQzehOMBrHxcKHqqPWXib1aFdcyeSsXO5cPU",
+      "y": "phQIQhpA5KAivNtv-qI9UzjMpAZTv8aDnwlYqhKj0jw",
+      "kid": "sTLJKoV4EsEiR6SW",
+      "alg": "ES256",
+      "use": "sig"
+    },
+    {
+      "kty": "RSA",
+      "n": "pIzu0jWJrPfE0iW3SX08goo26tHpexn9EsI5EjRVW2iYf0rirwXUBNtngWu14vQbw6rHXH7ouoAumIDRBOLOh14fDV9g2xCDtYoLKlaBGqymYg8BmViQaJBAq2FdwX950w3GvkpochzJEmt-oIDKDgWa7rZNiHWtpNgbP4I94JTIIM8TwGbhZq9yUTH3n2UtAqNXrfz0pWM74uQkYtbKMBQKr34alz7JH6MSeM7WhDsiNevoP5qFWzRzNX-Sq46ZLCs4S1rayy6uQX869-qKPOYEVVJU2Lsg4NFmduowL8zmOuacgdD8cFueTA7L4RRRsm-u8IW8Il9lEVJkXOR08w",
+      "e": "AQAB",
+      "kid": "rsa-wuJpcX4Auk4",
+      "alg": "PS384",
+      "use": "sig"
+    }
+  ]
+}
